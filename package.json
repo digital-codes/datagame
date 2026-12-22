@@ -23,7 +23,7 @@
     "@babylonjs/serializers": "^8.27.0",
     "babylonjs": "^8.27.0",
     "cannon-es": "^0.20.0",
-    "papaparse": "^5.5.3",
+    "papaparse": "^5.7.1",
     "proj4": "^2.19.10"
   }
 }
